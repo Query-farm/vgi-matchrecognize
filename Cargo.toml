@@ -24,7 +24,7 @@ repository = "https://github.com/Query-farm/vgi-matchrecognize"
 # wasm32, and the browser transport serves over a byte channel rather than HTTP.
 vgi = { version = "0.50", default-features = false }
 vgi-rpc = { version = "0.32.3", default-features = false, features = ["macros"] }
-arrow = { version = "59", default-features = false, features = ["ipc"] }
+arrow = { version = "60", default-features = false, features = ["ipc"] }
 # LZ4 for the buffered-batch spool, applied to a whole record rather than through arrow's
 # IPC buffer compression — see `spool::compression`.
 #
